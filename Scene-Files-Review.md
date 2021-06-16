@@ -1,5 +1,7 @@
 Guidelines
 ----------
+**NOTE: This whole thing is a DRAFT ONLY for now!**
+
 - Feel free to create new pages for the individual scenes to review, if you find something worth of note. (Please use Markdown edit mode.)
 - Feel free to add comments if you find something worth of note that hasn't been mentioned yet.
 - Feel free to add files that have slipped through the cracks somehow.
